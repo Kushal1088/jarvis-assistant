@@ -1,0 +1,11 @@
+{
+  "name": "jarvis-assistant-root",
+  "version": "1.0.0",
+  "description": "Jarvis AI Assistant Monorepo Orchestration",
+  "scripts": {
+    "dev": "npx concurrently \"python backend/run.py\" \"cd frontend && npm run dev\""
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC"
+}
